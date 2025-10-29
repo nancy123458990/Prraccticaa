@@ -1,0 +1,16 @@
+type Cliente {
+    id: ID!
+    nombre: String!
+    correo: String!
+}
+
+type Query {
+    clientes: [Cliente]
+    cliente(id: ID!): Cliente
+}
+
+type Mutation {
+    crearCliente(nombre: String!, correo: String!): Cliente
+    actualizarCliente(id: ID!, nombre: String, correo: String): Cliente
+    eliminarCliente(id: ID!): String
+}
